@@ -1,0 +1,40 @@
+{
+  "source": "uploaded code archive",
+  "capabilities": [
+    {
+      "capability": "TanStack marketplace code, routes and asset pointers",
+      "source": "screenshot-perfect-a68f6587-main.zip",
+      "outcome": "preserve and activate existing code; representative browser journeys, 38 tests, lint and production build passed",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "Frontend demo accounts, local records and workflows",
+      "source": "shared marketplace state",
+      "outcome": "preserve browser simulation; no database or external providers exist; representative browser journeys, 38 tests, lint and production build passed",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "Production services and user exports",
+      "source": "none detected",
+      "outcome": "not applicable to explicitly frontend-only prototype",
+      "status": "not_applicable",
+      "next_action": "none"
+    },
+    {
+      "capability": "Original source reconciliation",
+      "source": "separate original repository not supplied or accessible",
+      "outcome": "uploaded code remains the source of truth",
+      "status": "pending",
+      "next_action": "user supplies the separate original repository or accessible project URL"
+    },
+    {
+      "capability": "Automotive imagery",
+      "source": "user-approved generated replacement illustrations",
+      "outcome": "eight image assets connected; original design retained; illustrative not exact product photographs",
+      "status": "verified",
+      "next_action": "none"
+    }
+  ]
+}
